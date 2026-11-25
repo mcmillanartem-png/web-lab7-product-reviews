@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Отзывы о товаре</title>
+  <link rel="manifest" href="/manifest.json">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <nav><a href="/">Главная</a> | <a href="/reviews">Отзывы</a> | <a href="/about">О себе</a></nav>
+
+  <h1>Отзывы о товаре</h1>
+
+  <h2>Добавить отзыв</h2>
+  <form id="form">
+    <p>ID товара: <input id="productId" type="number" min="1" value="1" required></p>
+    <p>Оценка (1–5): <input id="rating" type="number" min="1" max="5" value="5" required></p>
+    <p>Комментарий: <input id="comment" type="text"></p>
+    <button type="submit">Добавить</button>
+  </form>
+  <p id="message"></p>
+
+  <h2>Список отзывов</h2>
+  <p>
+    Фильтр по ID товара: <input id="filter" type="number" min="1" placeholder="все">
+    <button id="filterBtn">Показать</button>
+  </p>
+  <p id="avg"></p>
+  <ul id="list"></ul>
+
+  <script src="/script.js"></script>
+  <script src="/reviews.js"></script>
+</body>
+</html>

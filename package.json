@@ -1,0 +1,13 @@
+{
+  "name": "lab7",
+  "version": "1.0.0",
+  "description": "Лабораторная работа №7, вариант 20: отзывы о товаре (SQLite + Express)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
